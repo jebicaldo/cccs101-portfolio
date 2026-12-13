@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | CCCS 101 Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">CCCS 101 Portfolio</a>
+    </div>
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<main id="main-content" class="container">
+    <section class="hero-section">
+        <h1>My Projects and Artifacts</h1>
+        <p class="subtitle">Explore my programming activities, laboratory exercises, and completed projects.</p>
+    </section>
+
+    <section class="project-group">
+        <h2>Computational Thinking</h2>
+        <div class="cards-grid">
+<article class="card">
+    <h3>Municipal Smart Water Tariff Billing System</h3>
+    <p class="artifact-meta">CCCS 101 | Algorithm and Flowchart | Skills: decomposition, pseudocode, problem-solving</p>
+
+    <figure>
+        <img src="assets/images/water-tariff-flowchart.png"
+             alt="Flowchart showing the steps for computing a municipal water bill"
+             width="800" height="600">
+        <figcaption>Flowchart for the Municipal Smart Water Tariff Billing System.</figcaption>
+    </figure>
+    <pre><code>
+ALGORITHM MunicipalWaterTariffBilling
+BEGIN
+    INPUT consumption
+    INPUT is_senior
+
+    SET base_fee = 120
+    SET surcharge = 35
+
+    SET remaining = MAX(consumption - 10, 0)
+    SET tier1_charge = MIN(remaining, 10) * 18.50
+    SET remaining = MAX(remaining - 10, 0)
+
+    SET tier2_charge = MIN(remaining, 15) * 24
+    SET remaining = MAX(remaining - 15, 0)
+
+    SET tier3_charge = remaining * 32
+
+    SET subtotal = base_fee + tier1_charge
+                   + tier2_charge + tier3_charge
+
+    IF is_senior == TRUE THEN
+        SET discount = subtotal * 0.05
+    ELSE
+        SET discount = 0
+    ENDIF
+
+    SET final_bill = subtotal - discount + surcharge
+
+    DISPLAY final_bill
+END
+</code></pre>
+
+    <p><strong>What I did:</strong> I created an algorithm and flowchart for calculating a customer's water bill based on monthly consumption, rates, and applicable discounts.</p>
+
+    <p><strong>What I learned:</strong> I learned how breaking a billing problem into smaller steps makes the solution easier to organize.</p>
+</article>
+
+<article class="card">
+    <h3>Academic Standing and Latin Honors Checker</h3>
+    <p class="artifact-meta">CCCS 101 | Algorithm and Flowchart | Skills: conditional statements, decision-making, problem-solving</p>
+
+    <figure>
+        <img src="assets/images/latin-honors-flowchart.png"
+             alt="Flowchart showing the decision process for checking academic standing and Latin honors eligibility"
+             width="800" height="600">
+        <figcaption>Flowchart for the Academic Standing and Latin Honors Checker.</figcaption>
+    </figure>
+
+    <p><strong>What I did:</strong> I designed an algorithm and flowchart that checks a student's academic standing and determines eligibility for Latin honors based on the given conditions.</p>
+
+    <p><strong>What I learned:</strong> I learned how decision-making conditions help an algorithm produce different results depending on the student's academic information.</p>
+</article>
+
+<article class="card">
+    <h3>Bicol River Flood Alert System</h3>
+    <p class="artifact-meta">CCCS 101 | Algorithm and Flowchart | Skills: conditionals, monitoring, logical thinking</p>
+
+    <figure>
+        <img src="assets/images/bicol-flood-alert-flowchart.png"
+             alt="Flowchart showing the water-level monitoring and flood alert process"
+             width="800" height="600">
+        <figcaption>Flowchart for the Bicol River Flood Alert System.</figcaption>
+    </figure>
+
+    <p><strong>What I did:</strong> I designed a flood alert algorithm that monitors river water levels and assigns warning statuses based on specific thresholds.</p>
+
+    <p><strong>What I learned:</strong> I learned how algorithms can help organize monitoring processes and support early warning systems.</p>
+</article>
+
+        </div>
+    </section>
+<section id="systems-cli" class="project-group">
+    <h2>Systems and CLI</h2>
+    <div class="cards-grid">
+
+<article class="card">
+    <h3>Foundations of Computing: Generations of Computers</h3>
+    <p class="artifact-meta">CCCS 101 – Learning Task 1 | Hardware Research | Skills: research, comparison, understanding computer technologies</p>
+
+    <figure>
+        <img src="assets/images/foundations-computing.png"
+             alt="Table comparing the five generations of computers and their hardware technologies"
+             width="768" height="1024">
+        <figcaption>Generational Hardware Breakdown from Learning Task 1.</figcaption>
+    </figure>
+
+    <p><strong>What I did:</strong> I compared the five generations of computers by identifying their main technologies, storage or input/output media, and representative computer systems.</p>
+
+    <p><strong>What I learned:</strong> I learned how computer hardware evolved from vacuum tubes to modern microprocessors and newer computing technologies.</p>
+</article>
+<article class="card">
+    <h3>Python Allowance Tracker</h3>
+    <p class="artifact-meta">CCCS 102 | Final Project | Skills: Python programming, modular programming, file handling, data processing, and command-line interaction</p>
+
+    <figure>
+        <img src="assets/images/allowance-tracker.png"
+             alt="Screenshot of my Python Baon and Allowance Expense Tracker project"
+             width="800" height="600">
+        <figcaption>Baon / Allowance Expense Tracker final project.</figcaption>
+    </figure>
+
+   <p><strong>What I did:</strong> I developed a menu-driven Python Allowance Tracker that allows users to add, view, search, update, and delete allowance records. It also displays allowance summaries, monthly totals, and an estimate of the next allowance. The program saves records in a CSV file.</p>
+
+<p><strong>What I learned:</strong> I improved my understanding of Python functions, modular programming, input validation, file handling, and data processing. I also learned how to organize a console-based program into separate modules.</p>
+</article>
+    </div>
+</section>
+
+<section id="networking-security" class="project-group">
+    <h2>Networking and Security</h2>
+    <div class="cards-grid">
+
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>
